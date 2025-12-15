@@ -1,12 +1,27 @@
-# React + Vite
+Powered by the GitHub Public API, this app delivers real-time data with a smooth, fast, and responsive UI. Clean design, zero drama, all code.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔥 What Makes It Cool?
 
-Currently, two official plugins are available:
+🔍 Instant GitHub user search
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👨‍💻 Dev profiles with bio, followers & repo stats
 
-## Expanding the ESLint configuration
+📦 Public repositories with stars & forks
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚡ Super-fast React performance
+
+📱 Looks great on all devices
+
+🛠 Built With
+
+React.js
+
+GitHub REST API
+
+CSS / Tailwind / Bootstrap
+
+React Hooks
+
+😎 Why This App?
+
+Because opening 10 GitHub tabs is boring. This does it faster — and cooler.
