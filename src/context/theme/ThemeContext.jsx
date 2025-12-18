@@ -1,17 +1,26 @@
 import { createContext, useReducer } from "react";
 import { ThemeReducer, themeValues } from "./ThemeReducer";
 
-const ThemeContext = createContext()
+const ThemeContext = createContext({
+  theme: themeValues,
+  dispatch: () => {}
+})
 
 export const ThemeProvider = ({ children }) => {
 
-    let localTheme = JSON.parse(localStorage.getItem('theme'))
+   let localTheme
+try {
+  localTheme = JSON.parse(localStorage.getItem('theme'))
+} catch {
+  localTheme = null
+}
 
 
 
-    const initialState = {
-        theme: localTheme
-    }
+const initialState = {
+  theme: localTheme || themeValues
+}
+
 
     const [state, dispatch] = useReducer(ThemeReducer, initialState)
 

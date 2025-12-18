@@ -1,7 +1,7 @@
-import React, { useContext } from 'react'
+import { useContext } from 'react'
+import Form from '../components/Form'
 import UsersListGroup from '../components/UsersListGroup'
 import ThemeContext from '../context/theme/ThemeContext'
-import Form from '../components/Form'
 
 const Home = () => {
 
@@ -10,7 +10,11 @@ const Home = () => {
 
     return (
         <>
-            <div className={`min-h-screen ${theme.bgColor} p-8 bg-[#9CC6DB]`}>
+          <div
+    className={`${theme?.bgColor || 'bg-slate-800'} ${
+      theme?.color || 'text-white'
+    }`}
+  >
                 <Form />
                 <UsersListGroup />
             </div>

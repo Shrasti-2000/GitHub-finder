@@ -1,20 +1,22 @@
 
 export let themeValues = {
-    modernTheme: {
-        font: 'Poppins',
-        bgColor: 'bg-slate-800',
-        color: 'text-white'
-    },
-    classicTheme: {
-        font: 'Roboto Slab',
-        bgColor: 'bg-sky-700'
-    },
-    neonTheme: {
-        font: 'Space Grotesk',
-        bgColor: 'bg-lime-400',
-        color: 'text-black'
-    },
+  modernTheme: {
+    font: 'Poppins',
+    bgColor: 'bg-slate-800',
+    color: 'text-white'
+  },
+  classicTheme: {
+    font: 'Roboto Slab',
+    bgColor: 'bg-sky-700',
+    color: 'text-white'   // ✅ ADD THIS
+  },
+  neonTheme: {
+    font: 'Space Grotesk',
+    bgColor: 'bg-lime-400',
+    color: 'text-black'
+  },
 }
+
 
 
 export const ThemeReducer = (state, action) => {
